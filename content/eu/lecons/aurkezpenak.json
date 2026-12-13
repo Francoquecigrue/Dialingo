@@ -1,0 +1,115 @@
+{
+  "id": "aurkezpenak",
+  "langue": "eu",
+  "titre": "Aurkezpenak : se présenter",
+  "objectif": "Dire son nom, demander comment ça va, dire d'où l'on vient, et conjuguer « être » au présent.",
+  "decouverte": {
+    "titre": "Ce qu'il faut savoir avant de commencer",
+    "sections": [
+      {
+        "type": "culture",
+        "titre": "Tutoyer, vouvoyer… ou « hika »",
+        "texte": "En basque unifié, « tu » se dit **zu**. C'est la forme neutre de tous les jours, avec un inconnu comme avec un ami.\n\nIl existe aussi un tutoiement intime, **hi**, et toute une manière de parler qui va avec : le **hitano** (ou *hika*). Il modifie les verbes selon que l'on s'adresse à un homme ou à une femme, même quand on ne parle pas d'eux. On l'emploie entre proches, frères et sœurs, amis d'enfance. Il a reculé au XXᵉ siècle, mais il reste vivant dans certaines régions, et des associations le défendent.\n\nHistoriquement, *zu* était un pluriel, comme notre « vous » de politesse. Il a pris le sens singulier, et un nouveau pluriel est apparu : **zuek** (« vous » à plusieurs)."
+      },
+      {
+        "type": "etymologie",
+        "titre": "Maite, Miren, Kepa : des prénoms à lire",
+        "texte": "Beaucoup de prénoms basques sont des mots courants. **Maite** signifie « aimé(e), cher » : *maite zaitut* = je t'aime. **Alaitz** contient *alai*, « joyeux ».\n\nD'autres sont des formes basques de prénoms chrétiens : **Kepa** (Pierre, de l'araméen *Kephas*, « roc »), **Mikel** (Michel), **Jon** (Jean). Une bonne partie de ces formes a été fixée au début du XXᵉ siècle, notamment par la liste de saints de Sabino Arana (*Deun-ixendegi euzkotarra*, 1910), qui voulait des prénoms au son « purement » basque."
+      },
+      {
+        "type": "grammaire",
+        "titre": "Le verbe à la fin, et « être » qui change de forme",
+        "texte": "L'ordre de base est **sujet – complément – verbe** : *Ni Miren naiz* = « moi Miren suis ». Le verbe conjugué vient en fin de phrase.\n\nLe verbe *izan* (être) au présent :\n\n*ni naiz* (je suis) · *zu zara* (tu es) · *hura da* (il/elle est) · *gu gara* (nous sommes) · *zuek zarete* (vous êtes) · *haiek dira* (ils/elles sont).\n\nLe verbe indique déjà la personne, donc le pronom tombe souvent : *Miren naiz* suffit. Pour dire d'où l'on est, on ajoute **-ko** au nom de lieu, puis l'article **-a** : *Baiona* → *Baionakoa naiz*, « je suis de Bayonne » (mot à mot « je suis le/la de-Bayonne »)."
+      }
+    ]
+  },
+  "exercices": [
+    {
+      "id": "naiz",
+      "type": "choix",
+      "consigne": "Complétez : « Ni Ane ___ » (Je suis Ane).",
+      "question": "Ni Ane ___",
+      "options": ["naiz", "zara", "da"],
+      "reponse": 0,
+      "explication": "*Naiz* va avec *ni* (je). *Zara* va avec *zu* (tu), *da* avec *hura* (il/elle). Le verbe se place en fin de phrase."
+    },
+    {
+      "id": "zein-da-izena",
+      "type": "choix",
+      "consigne": "Que veut dire cette question ?",
+      "question": "Zein da zure izena?",
+      "options": ["Comment t'appelles-tu ?", "D'où es-tu ?", "Comment ça va ?"],
+      "reponse": 0,
+      "explication": "Mot à mot : « Quel est ton nom ? » *Zein* = quel, *da* = est, *zure* = ton/ta, *izena* = le nom (*izen* + article *-a*). Réponse : *Nire izena Ane da*, « mon nom est Ane », ou plus simplement *Ane naiz*."
+    },
+    {
+      "id": "zer-moduz",
+      "type": "choix",
+      "consigne": "On vous demande « Zer moduz? ». Que répondez-vous ?",
+      "question": "Zer moduz?",
+      "options": ["Ondo, eskerrik asko", "Ane naiz", "Baionakoa naiz"],
+      "reponse": 0,
+      "explication": "*Zer moduz?* = « comment ça va ? » (mot à mot « de quelle manière ? », *modu* venant du latin *modus*). *Ondo* = bien ; *oso ondo* = très bien. Pour renvoyer la question : *eta zu?*, « et toi ? »."
+    },
+    {
+      "id": "paires-izan",
+      "type": "association",
+      "consigne": "Associez chaque forme à sa traduction.",
+      "paires": [
+        ["ni naiz", "je suis"],
+        ["zu zara", "tu es"],
+        ["hura da", "il/elle est"],
+        ["gu gara", "nous sommes"],
+        ["haiek dira", "ils/elles sont"]
+      ],
+      "explication": "Remarquez la régularité : *naiz*, *zara*, *gara*, *zarete*. Les formes du verbe basque contiennent une marque de la personne (*n-* pour « je », *z-* pour « tu/vous », *g-* pour « nous »). On retrouve ces marques dans beaucoup d'autres verbes."
+    },
+    {
+      "id": "nongoa",
+      "type": "choix",
+      "consigne": "Que veut dire cette phrase ?",
+      "question": "Donostiakoa naiz.",
+      "options": ["Je suis de Saint-Sébastien.", "Je vais à Saint-Sébastien.", "J'habite près de Saint-Sébastien."],
+      "reponse": 0,
+      "explication": "*Donostia* (Saint-Sébastien) + *-ko* (de) + *-a* (article) + *naiz* (je suis). La question correspondante est *Nongoa zara?*, « d'où es-tu ? ». *Donostia* vient de *Done Sebastian*, « saint Sébastien » en basque ancien."
+    },
+    {
+      "id": "traduire-je-suis",
+      "type": "traduction",
+      "sens": "fr-vers-langue",
+      "consigne": "Traduisez en basque.",
+      "question": "Je suis Mikel.",
+      "reponses": ["Ni Mikel naiz", "Mikel naiz", "Nire izena Mikel da"],
+      "explication": "*Ni Mikel naiz* ou simplement *Mikel naiz* : le verbe *naiz* dit déjà « je ». *Nire izena Mikel da* (« mon nom est Mikel ») est aussi correct."
+    },
+    {
+      "id": "traduire-tu-es",
+      "type": "traduction",
+      "sens": "langue-vers-fr",
+      "consigne": "Traduisez en français.",
+      "question": "Zu nor zara?",
+      "reponses": ["Qui es-tu", "Qui êtes-vous", "Toi, qui es-tu", "Qui es tu", "Qui êtes vous"],
+      "explication": "*Zu* = tu/toi, *nor* = qui, *zara* = es. Le mot interrogatif se place juste devant le verbe : c'est la position de l'élément sur lequel porte la question (ou l'insistance), une règle importante de l'ordre des mots en basque."
+    }
+  ],
+  "sources": [
+    { "titre": "Euskaltzaindia, Académie de la langue basque", "url": "https://www.euskaltzaindia.eus/", "note": "conjugaison normative de izan, Euskal Gramatika Osoa (grammaire de référence)" },
+    { "titre": "Elhuyar Hiztegiak, dictionnaires en ligne", "url": "https://hiztegiak.elhuyar.eus/", "note": "sens des mots (maite, alai, modu)" },
+    { "titre": "Sabino Arana, Deun-ixendegi euzkotarra, 1910", "note": "liste de prénoms basques, origine de nombreuses formes actuelles" },
+    { "titre": "José Ignacio Hualde et Jon Ortiz de Urbina (dir.), A Grammar of Basque, Mouton de Gruyter, 2003", "note": "ordre des mots, focalisation, hitano" }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "par": "",
+    "date": "",
+    "notes": [
+      "Rédigé sans relecture par un bascophone ; sources citées de mémoire, non consultées en ligne au moment de la rédaction.",
+      "Vérifier que « Zu nor zara? » est naturel, ou si « Nor zara zu? » / « Nor zara? » est préférable comme modèle.",
+      "Vérifier l'histoire de zu (ancien pluriel devenu singulier) et la formulation sur le hitano.",
+      "Vérifier le rôle exact de Sabino Arana dans la fixation de Kepa, Mikel, Jon (certains sont plus anciens).",
+      "Alaitz < alai : à confirmer.",
+      "Modu < latin modus (direct ou via le castillan ?) : à confirmer.",
+      "Donostia < Done Sebastian : étymologie courante, à confirmer."
+    ]
+  }
+}

@@ -10,11 +10,19 @@ Aucune dépendance à installer, aucune étape de build. Il faut Node 20 ou plus
 
 ```sh
 npm start            # http://localhost:8000
-npm test             # tests unitaires (comparaison des réponses, validation)
+npm test             # tests unitaires (comparaison des réponses, validation, progression)
 npm run valider      # vérifie tout le contenu de content/
 ```
 
 Ouvrir `index.html` directement depuis le disque ne marche pas : les modules JavaScript et le service worker exigent un serveur.
+
+## En ligne
+
+Adresse : https://francoquecigrue.github.io/Dialingo/
+
+Le workflow `.github/workflows/pages.yml` republie l'app à chaque push sur `main` (après `npm test` et `npm run valider`). Prérequis, une seule fois : *Settings > Pages > Build and deployment > Source = GitHub Actions*.
+
+Tous les chemins de l'app sont relatifs, elle fonctionne donc sous le sous-chemin `/Dialingo/`, service worker compris. Après une modification de la coquille (HTML, JS, CSS, icônes), changer `VERSION` dans `sw.js` pour que les téléphones récupèrent la nouvelle version.
 
 ## Architecture
 
@@ -26,7 +34,7 @@ src/engine/                               moteur, indépendant de toute langue
   validation.js    règles du format (partagées avec le script et la CI)
   exercices.js     un rendu par type d'exercice
   normaliser.js    comparaison tolérante des réponses saisies
-  progression.js   scores en localStorage (pas de compte, pas de serveur)
+  progression.js   scores en localStorage, déblocage des leçons (pas de compte, pas de serveur)
 content/                                  le contenu, un dossier par langue
   langues.json
   eu/cours.json, eu/lecons/*.json
@@ -45,8 +53,8 @@ docs/format-lecon.md                      le format d'une leçon, champ par cham
 | Étape | Contenu | État |
 |---|---|---|
 | 1. Cadrage et squelette | PWA, moteur séparé du contenu, format de leçon documenté avec une leçon d'exemple, validation et tests | **fait** |
-| 2. Prototype basque | 3 ou 4 leçons complètes en basque unifié, chacune avec fiche découverte et sources ; premiers retours sur le format | à faire |
+| 2. Prototype basque | 4 leçons en basque unifié (salutations, se présenter, nombres, article et noms de lieux), chacune avec fiche découverte et sources ; parcours avec déblocage et suivi | **fait** (contenu à faire relire) |
 | 3. Wallon et occitan | modules wallon (liégeois) et occitan (languedocien) ; sources citées pour chaque leçon ; liste des points à faire vérifier par des locuteurs ; choix de l'orthographe de référence (voir `content/wa/README.md` et `content/oc/README.md`) | à faire |
 | 4. Audio et tests utilisateurs | enregistrements par des locuteurs, lecture dans les exercices ; sessions de test avec quelques utilisateurs et corrections | à faire |
 
-La leçon `eu/exemple-kaixo` sert à démontrer le format. Elle n'a pas été relue par un bascophone et sera reprise ou remplacée à l'étape 2.
+Les quatre leçons basques sont au statut `a_verifier` : aucune n'a été relue par un bascophone, et les sources ont été citées sans pouvoir être consultées en ligne au moment de la rédaction. Les points douteux de chaque leçon sont listés dans son champ `verification.notes`, à soumettre à un relecteur.
