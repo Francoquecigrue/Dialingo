@@ -16,6 +16,14 @@ npm run valider      # vérifie tout le contenu de content/
 
 Ouvrir `index.html` directement depuis le disque ne marche pas : les modules JavaScript et le service worker exigent un serveur.
 
+## En ligne
+
+Adresse : https://francoquecigrue.github.io/dialingo/
+
+Le workflow `.github/workflows/pages.yml` republie l'app à chaque push sur `main` (après `npm test` et `npm run valider`). Prérequis, une seule fois : *Settings > Pages > Build and deployment > Source = GitHub Actions*.
+
+Tous les chemins de l'app sont relatifs, elle fonctionne donc sous le sous-chemin `/dialingo/`, service worker compris. Après une modification de la coquille (HTML, JS, CSS, icônes), changer `VERSION` dans `sw.js` pour que les téléphones récupèrent la nouvelle version.
+
 ## Architecture
 
 ```
