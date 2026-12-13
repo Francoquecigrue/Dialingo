@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { validerLecon } from '../src/engine/validation.js';
 
-const exemple = JSON.parse(await readFile(new URL('../content/eu/lecons/exemple-kaixo.json', import.meta.url), 'utf8'));
+const exemple = JSON.parse(await readFile(new URL('../content/eu/lecons/kaixo.json', import.meta.url), 'utf8'));
 const copie = () => structuredClone(exemple);
 
 test("la leçon d'exemple est valide", () => {
@@ -42,4 +42,12 @@ test('ids d\'exercice en double', () => {
 test('type d\'exercice inconnu', () => {
   const l = copie(); l.exercices[0].type = 'dictée';
   assert.match(validerLecon(l).join(), /inconnu/);
+});
+
+test('toutes les leçons basques du parcours sont valides', async () => {
+  const cours = JSON.parse(await readFile(new URL('../content/eu/cours.json', import.meta.url), 'utf8'));
+  for (const id of cours.unites.flatMap((u) => u.lecons)) {
+    const l = JSON.parse(await readFile(new URL(`../content/eu/lecons/${id}.json`, import.meta.url), 'utf8'));
+    assert.deepEqual(validerLecon(l, { langueAttendue: 'eu' }), [], id);
+  }
 });

@@ -3,7 +3,7 @@
 // - Tout le reste (dont content/) : réseau d'abord, cache en secours,
 //   pour que les corrections de contenu arrivent sans attendre une nouvelle version.
 // Changer VERSION à chaque modification de la coquille.
-const VERSION = 'dialingo-v1';
+const VERSION = 'dialingo-v2';
 const COQUILLE = [
   './',
   'index.html',

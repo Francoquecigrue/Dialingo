@@ -1,0 +1,126 @@
+{
+  "id": "zenbakiak",
+  "langue": "eu",
+  "titre": "Zenbakiak : compter par vingt",
+  "objectif": "Compter de 1 à 10, comprendre le système par vingtaines, et placer un nombre à côté d'un nom.",
+  "decouverte": {
+    "titre": "Ce qu'il faut savoir avant de commencer",
+    "sections": [
+      {
+        "type": "culture",
+        "titre": "Un « quatre-vingts » généralisé",
+        "texte": "Le français dit *quatre-vingts* : il compte par vingt entre 60 et 99. Le basque, lui, compte par vingt jusqu'à cent, de façon systématique.\n\n**hogei** = 20 · **berrogei** = 40 (« deux-vingts ») · **hirurogei** = 60 (« trois-vingts ») · **laurogei** = 80 (« quatre-vingts », exactement comme en français).\n\nEntre les vingtaines, on ajoute avec *-ta* (« et ») : *hogeita bat* = 21 (« vingt et un »), *hogeita hamar* = 30 (« vingt et dix »), *berrogeita hamabost* = 55 (« deux-vingts et quinze »). Le système par vingt existe dans d'autres langues d'Europe (breton, gallois, danois) ; on a parfois rapproché le français et le basque sur ce point, mais l'origine du *quatre-vingts* français reste débattue."
+      },
+      {
+        "type": "etymologie",
+        "titre": "Des nombres anciens… et un emprunt",
+        "texte": "La plupart des nombres basques n'ont pas de parenté connue : *bat*, *bi*, *hiru*, *lau*, *bost*, *hamar* ne ressemblent à rien de latin ou de celtique. C'est l'un des indices du statut d'**isolat** du basque.\n\nQuelques exceptions sont discutées. **Mila** (1000) vient très probablement du latin *mille*. Pour **sei** (6), un emprunt au latin *sex* (ou à une langue romane) a été proposé, sans consensus. **Ehun** (100), lui, est basque.\n\n**Berrogei** (40) contient une forme de *bi* (deux) devant *hogei* : c'est littéralement « deux fois vingt »."
+      },
+      {
+        "type": "grammaire",
+        "titre": "Où placer le nombre ?",
+        "texte": "**Bat** (un) se place **après** le nom, et sert aussi d'article indéfini : *etxe bat* = une maison.\n\nLes autres nombres se placent **avant** le nom, et le nom reste au singulier, sans marque de pluriel : *bi etxe* = deux maisons, *hiru katu* = trois chats. Le nombre suffit à dire la quantité, comme en hongrois ou en turc.\n\nÀ retenir : 1 *bat* · 2 *bi* · 3 *hiru* · 4 *lau* · 5 *bost* · 6 *sei* · 7 *zazpi* · 8 *zortzi* · 9 *bederatzi* · 10 *hamar*."
+      }
+    ]
+  },
+  "exercices": [
+    {
+      "id": "paires-1-5",
+      "type": "association",
+      "consigne": "Associez chaque nombre à sa valeur.",
+      "paires": [
+        ["bat", "1"],
+        ["bi", "2"],
+        ["hiru", "3"],
+        ["lau", "4"],
+        ["bost", "5"]
+      ],
+      "explication": "Astuce : *bi* et *bat* se ressemblent mais ne se confondent pas, *bat* c'est « un » et l'article indéfini. *Lau* (4) revient dans *laurogei* (80) ; *hiru* (3) dans *hirurogei* (60)."
+    },
+    {
+      "id": "paires-6-10",
+      "type": "association",
+      "consigne": "Associez chaque nombre à sa valeur.",
+      "paires": [
+        ["sei", "6"],
+        ["zazpi", "7"],
+        ["zortzi", "8"],
+        ["bederatzi", "9"],
+        ["hamar", "10"]
+      ],
+      "explication": "*Zazpi* (7) et *zortzi* (8) sont faciles à confondre. Pour *zazpi*, pensez à la devise *Zazpiak bat*, « les sept (provinces) font un ». *Bederatzi* (9) est le plus long ; *hamar* (10) revient dans tous les nombres de 11 à 19 : *hamaika* (11), *hamabi* (12), *hamahiru* (13)…"
+    },
+    {
+      "id": "laurogei",
+      "type": "choix",
+      "consigne": "Combien vaut ce nombre ?",
+      "question": "Laurogei",
+      "options": ["80", "40", "14"],
+      "reponse": 0,
+      "explication": "*Lau* (4) + *(h)ogei* (20) = « quatre-vingts », exactement la construction française. 40 se dit *berrogei* (« deux-vingts »), 14 *hamalau* (« dix-quatre »)."
+    },
+    {
+      "id": "hogeita-hamar",
+      "type": "choix",
+      "consigne": "Comment dit-on 30 ?",
+      "question": "30",
+      "options": ["hogeita hamar", "hiru hamar", "hirurogei"],
+      "reponse": 0,
+      "explication": "30 = « vingt et dix » : *hogei* + *-ta* (et) + *hamar*. *Hirurogei* (« trois-vingts ») vaut 60. *Hiru hamar* n'existe pas : le basque compte par vingtaines, pas par dizaines."
+    },
+    {
+      "id": "place-bat",
+      "type": "choix",
+      "consigne": "Comment dit-on « une maison » ?",
+      "question": "Une maison",
+      "options": ["etxe bat", "bat etxe", "etxeak bat"],
+      "reponse": 0,
+      "explication": "*Bat* suit le nom : *etxe bat*. C'est l'inverse des autres nombres, qui précèdent : *bi etxe*, *hiru etxe*."
+    },
+    {
+      "id": "bi-etxe",
+      "type": "choix",
+      "consigne": "Comment dit-on « deux maisons » ?",
+      "question": "Deux maisons",
+      "options": ["bi etxe", "etxe bi", "bi etxeak"],
+      "reponse": 0,
+      "explication": "Le nombre vient avant le nom, qui reste invariable : *bi etxe*. *Bi etxeak* existe aussi, mais avec l'article : « les deux maisons ». *Etxe bi* s'entend en biscayen, mais pas en batua."
+    },
+    {
+      "id": "traduire-21",
+      "type": "traduction",
+      "sens": "langue-vers-fr",
+      "consigne": "Écrivez ce nombre en chiffres ou en lettres.",
+      "question": "hogeita bat",
+      "reponses": ["21", "vingt et un", "vingt-et-un", "vingt-et un", "vingt et-un"],
+      "explication": "*Hogei* (20) + *-ta* (et) + *bat* (1) : « vingt et un », même logique qu'en français. Le *-ta* est une forme de *eta*, « et »."
+    },
+    {
+      "id": "traduire-trois-chats",
+      "type": "traduction",
+      "sens": "fr-vers-langue",
+      "consigne": "Traduisez en basque (chat se dit katu).",
+      "question": "Trois chats",
+      "reponses": ["hiru katu"],
+      "explication": "*Hiru katu* : le nombre devant, le nom invariable derrière. Pas de *-ak* de pluriel : *hiru katuak* voudrait dire « les trois chats »."
+    }
+  ],
+  "sources": [
+    { "titre": "Euskaltzaindia, Académie de la langue basque", "url": "https://www.euskaltzaindia.eus/", "note": "nombres et règles de placement en batua (Euskal Gramatika Osoa)" },
+    { "titre": "R. L. Trask, The History of Basque, Routledge, 1997", "note": "origine des nombres, emprunts mila et sei, système vigésimal" },
+    { "titre": "José Ignacio Hualde et Jon Ortiz de Urbina (dir.), A Grammar of Basque, Mouton de Gruyter, 2003", "note": "syntaxe des numéraux" },
+    { "titre": "Elhuyar Hiztegiak, dictionnaires en ligne", "url": "https://hiztegiak.elhuyar.eus/" }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "par": "",
+    "date": "",
+    "notes": [
+      "Rédigé sans relecture par un bascophone ; sources citées de mémoire, non consultées en ligne au moment de la rédaction.",
+      "mila < latin mille, et l'hypothèse sei < latin sex : à confirmer dans Trask.",
+      "Berrogei : vérifier l'analyse « forme de bi + hogei » (ber- / berr-).",
+      "« Etxe bi » en biscayen : vérifier.",
+      "Zazpiak bat : devise historique, vérifier la formulation « sept provinces »."
+    ]
+  }
+}

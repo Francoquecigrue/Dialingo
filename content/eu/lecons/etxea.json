@@ -1,0 +1,123 @@
+{
+  "id": "etxea",
+  "langue": "eu",
+  "titre": "Etxea : l'article et les noms de lieux",
+  "objectif": "Utiliser l'article « -a » et le pluriel « -ak », accorder un adjectif, et décoder des noms de famille et de lieux basques.",
+  "decouverte": {
+    "titre": "Ce qu'il faut savoir avant de commencer",
+    "sections": [
+      {
+        "type": "culture",
+        "titre": "La maison, au centre de tout",
+        "texte": "Dans la société rurale basque traditionnelle, la **maison** (*etxe*) était l'unité de base : elle avait un nom, transmis avec la terre à un seul héritier, et l'on était souvent désigné par le nom de sa maison plus que par son nom de famille. Une partie des noms de famille basques sont d'anciens noms de maisons.\n\nC'est pourquoi tant de noms commencent ou finissent par *etxe* : **Etxeberria** (la maison neuve), **Etxegarai** (la maison d'en haut), **Etxeandia** (la grande maison). Hors du Pays basque, ils ont été réécrits à l'espagnole ou à la française : *Echeverría*, *Etcheverry*, *Etchegaray*…"
+      },
+      {
+        "type": "etymologie",
+        "titre": "Lire un nom basque comme une phrase",
+        "texte": "Un nom de lieu basque se décompose souvent en nom + adjectif + article, dans l'ordre de la grammaire :\n\n*etxe* (maison) + *berri* (neuf) + *-a* (le/la) → **Etxeberria**.\n*ibar* (vallée, plaine) + *-a* → **Ibarra**.\n*mendi* (montagne) + *-eta* (lieu où il y a…) → **Mendieta**.\n\nLe prénom **Xabier** (Xavier) viendrait du château de Javier, en Navarre, dont le nom est souvent expliqué par *etxe berri*, « maison neuve ». C'est l'étymologie la plus citée, mais elle est discutée."
+      },
+      {
+        "type": "grammaire",
+        "titre": "Un article qui se colle à la fin",
+        "texte": "Le basque n'a pas de mot pour « le, la » : il ajoute **-a** à la fin du groupe nominal. Au pluriel, c'est **-ak**.\n\n*etxe* → *etxea* (la maison) → *etxeak* (les maisons).\n\nSi le mot finit déjà par *-a*, il ne double pas : *neska* (fille) → *neska* (la fille) → *neskak* (les filles).\n\nAvec un adjectif, l'article se colle **au dernier mot** seulement : *etxe berria* (la maison neuve), *mendi handiak* (les grandes montagnes). Un mot qui finit par **-r** double ce *r* : *zahar* (vieux) → *etxe zaharra* (la vieille maison)."
+      }
+    ]
+  },
+  "exercices": [
+    {
+      "id": "etxea-sens",
+      "type": "choix",
+      "consigne": "Que veut dire ce mot ?",
+      "question": "Etxeak",
+      "options": ["les maisons", "la maison", "une maison"],
+      "reponse": 0,
+      "explication": "*etxe* + *-ak* (article pluriel) = les maisons. *Etxea* = la maison, *etxe bat* = une maison."
+    },
+    {
+      "id": "paires-vocabulaire",
+      "type": "association",
+      "consigne": "Associez chaque mot à sa traduction.",
+      "paires": [
+        ["etxe", "maison"],
+        ["mendi", "montagne"],
+        ["itsaso", "mer"],
+        ["ibai", "rivière"],
+        ["herri", "village, pays"]
+      ],
+      "explication": "*Herri* a un sens large : village, pays, peuple. On le retrouve dans *Euskal Herria* (le pays basque) et dans les fêtes de village, *herriko festak*."
+    },
+    {
+      "id": "article-dernier-mot",
+      "type": "choix",
+      "consigne": "Comment dit-on « la maison neuve » ?",
+      "question": "La maison neuve",
+      "options": ["etxe berria", "etxea berria", "etxea berri"],
+      "reponse": 0,
+      "explication": "L'article *-a* se colle une seule fois, à la fin du groupe : *etxe berri* + *-a* = *etxe berria*. Le nom de famille **Etxeberria** n'est rien d'autre que cette expression soudée."
+    },
+    {
+      "id": "zaharra",
+      "type": "choix",
+      "consigne": "Comment dit-on « la vieille maison » (vieux = zahar) ?",
+      "question": "La vieille maison",
+      "options": ["etxe zaharra", "etxe zahara", "etxea zahar"],
+      "reponse": 0,
+      "explication": "Un mot qui finit par *-r* double le *r* devant l'article : *zahar* → *zaharra*. Même chose pour *ibar* → *Ibarra* (la vallée), devenu un nom de famille très répandu."
+    },
+    {
+      "id": "neska",
+      "type": "choix",
+      "consigne": "Comment dit-on « la fille » (fille = neska) ?",
+      "question": "La fille",
+      "options": ["neska", "neskaa", "neskea"],
+      "reponse": 0,
+      "explication": "Un mot terminé par *-a* ne prend pas de second *a* : *neska* veut dire à la fois « fille » et « la fille », c'est le contexte qui tranche. Au pluriel : *neskak*."
+    },
+    {
+      "id": "decoder-nom",
+      "type": "choix",
+      "consigne": "Que signifie ce nom de famille ?",
+      "question": "Etxegarai",
+      "options": ["la maison d'en haut", "la maison neuve", "la grande maison"],
+      "reponse": 0,
+      "explication": "*Garai* = haut, élevé. *Etxegarai* (*Etchegaray* en graphie française) désigne une maison située en hauteur. La maison neuve serait *Etxeberri(a)*, la grande maison *Etxeandia* (*handi* = grand)."
+    },
+    {
+      "id": "traduire-montagnes",
+      "type": "traduction",
+      "sens": "fr-vers-langue",
+      "consigne": "Traduisez en basque (grand = handi).",
+      "question": "Les grandes montagnes",
+      "reponses": ["mendi handiak"],
+      "explication": "*mendi* (montagne) + *handi* (grand) + *-ak* (article pluriel). L'adjectif suit le nom, l'article pluriel vient en dernier, et le nom lui-même ne change pas."
+    },
+    {
+      "id": "traduire-etxe-gorria",
+      "type": "traduction",
+      "sens": "langue-vers-fr",
+      "consigne": "Traduisez en français (gorri = rouge).",
+      "question": "etxe gorria",
+      "reponses": ["la maison rouge"],
+      "explication": "*etxe* (maison) + *gorri* (rouge) + *-a* (la). Les maisons labourdines traditionnelles ont justement des colombages et des volets peints en rouge ou en vert."
+    }
+  ],
+  "sources": [
+    { "titre": "Euskaltzaindia, Académie de la langue basque", "url": "https://www.euskaltzaindia.eus/", "note": "déclinaison de l'article en batua ; base de données onomastique (EODA) pour les noms de lieux et de famille" },
+    { "titre": "Koldo Mitxelena, Apellidos vascos, 1953 (rééd. Txertoa)", "note": "étymologie des noms de famille basques" },
+    { "titre": "Elhuyar Hiztegiak, dictionnaires en ligne", "url": "https://hiztegiak.elhuyar.eus/", "note": "vocabulaire (garai, ibar, herri)" },
+    { "titre": "José Ignacio Hualde et Jon Ortiz de Urbina (dir.), A Grammar of Basque, Mouton de Gruyter, 2003", "note": "article, pluriel, groupe nominal" }
+  ],
+  "verification": {
+    "statut": "a_verifier",
+    "par": "",
+    "date": "",
+    "notes": [
+      "Rédigé sans relecture par un bascophone ; sources citées de mémoire, non consultées en ligne au moment de la rédaction.",
+      "Section culture (maison, héritier unique, noms de maison) : à faire relire par quelqu'un qui connaît l'histoire sociale basque.",
+      "Xabier < Javier < etxe berri : étymologie discutée, vérifier la formulation.",
+      "Mendieta : vérifier l'analyse -eta « lieu où il y a ».",
+      "Etxeandia : vérifier que c'est une forme attestée (etxe + handi + -a).",
+      "Couleur des maisons labourdines (rouge, vert) : vérifier."
+    ]
+  }
+}
