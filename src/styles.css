@@ -60,7 +60,7 @@ a.carte:hover, a.carte:focus-visible { border-color: var(--accent); }
   display: grid; padding: .85rem 1rem; border-radius: var(--rayon);
   background: var(--surface); border: 1px solid var(--bord); color: inherit; text-decoration: none;
 }
-.lecon:hover { border-color: var(--accent); }
+a.lecon:hover { border-color: var(--accent); }
 .lecon .titre { font-weight: 600; }
 .lecon .objectif, .lecon .score { color: var(--doux); font-size: .92rem; }
 
@@ -130,3 +130,29 @@ a.carte:hover, a.carte:focus-visible { border-color: var(--accent); }
 
 :focus-visible { outline: 3px solid #e0a526; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Progression du parcours */
+.suivi { display: grid; gap: .5rem; margin: 1rem 0 .5rem; }
+.suivi p { margin: 0; font-weight: 600; }
+.suivi .progression { margin: 0; }
+.suivi .bouton { justify-self: start; }
+.lecon { position: relative; grid-template-columns: 2rem 1fr; column-gap: .6rem; }
+.lecon > :not(.numero):not(.badge) { grid-column: 2; }
+.lecon .numero {
+  grid-row: 1 / span 3; align-self: start;
+  width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--bord); color: var(--doux); font-weight: 700; font-size: .9rem;
+}
+.lecon.reussie .numero { background: var(--juste-fond); color: var(--juste); }
+.lecon.ouverte .numero { background: var(--accent-clair); color: var(--accent); }
+.lecon.verrouillee { opacity: .55; }
+.lecon .etat { color: var(--doux); font-size: .85rem; }
+.lecon .badge { top: .85rem; }
+.message-bilan { padding: .7rem .9rem; border-radius: 8px; }
+.message-bilan.reussi { background: var(--juste-fond); color: var(--juste); }
+.message-bilan.echec { background: var(--faux-fond); color: var(--faux); }
+.lien-discret {
+  margin-top: 2rem; font: inherit; font-size: .85rem; color: var(--doux);
+  background: none; border: none; text-decoration: underline; cursor: pointer; padding: 0;
+}
+.lecon .titre { padding-right: 5rem; }

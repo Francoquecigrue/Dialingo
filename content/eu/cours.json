@@ -4,7 +4,12 @@
     {
       "id": "premiers-pas",
       "titre": "Premiers pas",
-      "lecons": ["exemple-kaixo"]
+      "lecons": ["kaixo", "aurkezpenak"]
+    },
+    {
+      "id": "compter-nommer",
+      "titre": "Compter et nommer",
+      "lecons": ["zenbakiak", "etxea"]
     }
   ]
 }

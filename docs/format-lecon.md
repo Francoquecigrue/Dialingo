@@ -2,7 +2,7 @@
 
 Une leçon = **une fiche découverte** (on explique d'abord) + **des exercices** (chacun suivi d'une explication) + **des sources** et un **statut de vérification**.
 
-Exemple complet et valide : [`content/eu/lecons/exemple-kaixo.json`](../content/eu/lecons/exemple-kaixo.json).
+Exemple complet et valide : [`content/eu/lecons/kaixo.json`](../content/eu/lecons/kaixo.json).
 
 ## Où ranger les fichiers
 
@@ -41,6 +41,10 @@ Après toute modification : `npm run valider`. La même validation tourne dans l
 ```
 
 Une leçon présente dans `lecons/` mais absente de `cours.json` n'est pas affichée (le validateur le signale).
+
+**L'ordre de `cours.json` est le parcours.** Les leçons se suivent dans cet ordre, unités comprises, et chaque leçon n'y figure qu'une fois. La première est ouverte ; les suivantes se débloquent l'une après l'autre quand la précédente est **réussie**, c'est-à-dire quand son meilleur score atteint 60 % des exercices, arrondi au-dessus (5 sur 8, 5 sur 7). Le seuil est `SEUIL_REUSSITE` dans `src/engine/progression.js`.
+
+Conséquence pour les auteurs : ajouter des exercices à une leçon déjà publiée remet à zéro son meilleur score chez les utilisateurs (l'ancien score n'est plus comparable), et referme les leçons suivantes jusqu'à ce qu'elle soit refaite. Insérer une leçon au milieu du parcours la rend obligatoire pour accéder à la suite.
 
 ## Leçon
 

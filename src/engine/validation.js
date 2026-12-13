@@ -82,9 +82,16 @@ export function validerCours(cours, { langueAttendue } = {}) {
   if (!cours || typeof cours !== 'object') return ['le cours doit être un objet JSON'];
   if (langueAttendue && cours.langue !== langueAttendue) e.push(`langue « ${cours.langue} » ≠ « ${langueAttendue} »`);
   if (!Array.isArray(cours.unites)) return [...e, '« unites » doit être une liste'];
+  const vues = new Set();
   cours.unites.forEach((u, i) => {
     if (!estTexte(u.id) || !estTexte(u.titre)) e.push(`unites[${i}] : id et titre requis`);
-    if (!Array.isArray(u.lecons) || !u.lecons.every(estTexte)) e.push(`unites[${i}] : « lecons » doit lister des identifiants`);
+    if (!Array.isArray(u.lecons) || !u.lecons.every(estTexte)) { e.push(`unites[${i}] : « lecons » doit lister des identifiants`); return; }
+    if (u.lecons.length === 0) e.push(`unites[${i}] : unité vide`);
+    // Le parcours est linéaire : une leçon n'y figure qu'une fois, sinon le déblocage serait ambigu.
+    for (const id of u.lecons) {
+      if (vues.has(id)) e.push(`unites[${i}] : la leçon « ${id} » figure deux fois dans le parcours`);
+      vues.add(id);
+    }
   });
   return e;
 }
