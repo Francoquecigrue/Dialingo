@@ -18,11 +18,11 @@ Ouvrir `index.html` directement depuis le disque ne marche pas : les modules Jav
 
 ## En ligne
 
-Adresse : https://francoquecigrue.github.io/dialingo/
+Adresse : https://francoquecigrue.github.io/Dialingo/
 
 Le workflow `.github/workflows/pages.yml` republie l'app à chaque push sur `main` (après `npm test` et `npm run valider`). Prérequis, une seule fois : *Settings > Pages > Build and deployment > Source = GitHub Actions*.
 
-Tous les chemins de l'app sont relatifs, elle fonctionne donc sous le sous-chemin `/dialingo/`, service worker compris. Après une modification de la coquille (HTML, JS, CSS, icônes), changer `VERSION` dans `sw.js` pour que les téléphones récupèrent la nouvelle version.
+Tous les chemins de l'app sont relatifs, elle fonctionne donc sous le sous-chemin `/Dialingo/`, service worker compris. Après une modification de la coquille (HTML, JS, CSS, icônes), changer `VERSION` dans `sw.js` pour que les téléphones récupèrent la nouvelle version.
 
 ## Architecture
 
