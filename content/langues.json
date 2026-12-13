@@ -1,0 +1,26 @@
+{
+  "langues": [
+    {
+      "id": "eu",
+      "nom": "Basque",
+      "endonyme": "Euskara",
+      "variante": "basque unifié (batua)",
+      "statut": "pilote",
+      "presentation": "Parlé de part et d'autre des Pyrénées occidentales, le basque est un **isolat** : aucune parenté avec une autre langue vivante n'a été démontrée. Il était là avant l'arrivée des langues indo-européennes dans la région."
+    },
+    {
+      "id": "wa",
+      "nom": "Wallon",
+      "endonyme": "Walon",
+      "variante": "liégeois",
+      "statut": "a_venir"
+    },
+    {
+      "id": "oc",
+      "nom": "Occitan",
+      "endonyme": "Occitan",
+      "variante": "languedocien",
+      "statut": "a_venir"
+    }
+  ]
+}
